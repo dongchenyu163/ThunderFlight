@@ -1,0 +1,123 @@
+# ==================================================
+# Unreal Engine 5 - Project Git Ignore
+# ==================================================
+
+# Unreal Engine generated directories
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+
+# Plugin generated directories
+/Plugins/**/Binaries/
+/Plugins/**/Intermediate/
+/Plugins/**/Saved/
+/Plugins/**/DerivedDataCache/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Visual Studio Code - local settings
+.vscode/ipch/
+.vscode/.browse.VC.db*
+.vscode/.ropeproject/
+
+# JetBrains Rider / CLion
+.idea/
+*.DotSettings.user
+cmake-build-*/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.xcuserstate
+
+# Compiler temporary files
+*.obj
+*.o
+*.pch
+*.gch
+*.slo
+*.lo
+*.ilk
+*.idb
+*.tlog
+*.ipch
+
+# Debug symbols
+*.pdb
+*.dSYM/
+*.dmp
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Packaged game output
+/Packaged/
+/PackagedBuilds/
+/StagedBuilds/
+/Releases/
+/Artifacts/
+/ShippingBuilds/
+
+# Unreal Engine cooked packages
+*.pak
+*.ucas
+*.utoc
+
+# Steam upload output
+/SteamBuild/output/
+/SteamBuild/content/
+/SteamBuild/logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js / MCP tools
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.keystore
+*.jks
+/Secrets/
+
+# Operating system
+.DS_Store
+.AppleDouble
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
